@@ -1,0 +1,5 @@
+This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/ .
+
+Original configuration: Johnshall / Shadowrocket-ADBlock-Rules-Forever, derived from LOWERTOP/Shadowrocket.
+Source: https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever/blob/release/lazy_group.conf
+Modified 2026-12-22: Twitter/X media routing and QUIC settings.
